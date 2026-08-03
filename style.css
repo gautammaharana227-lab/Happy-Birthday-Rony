@@ -1,0 +1,600 @@
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#2b0000;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#3a0000;
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(#ffd700,#ffae00);
+    border-radius:20px;
+}
+
+/* =========================
+   LOADER
+========================= */
+
+#loader{
+    position:fixed;
+    inset:0;
+    background:#1a0000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+.loader-box{
+    width:380px;
+    padding:40px;
+    text-align:center;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,215,0,.4);
+    backdrop-filter:blur(18px);
+    border-radius:20px;
+    box-shadow:0 0 40px rgba(255,215,0,.2);
+}
+
+.loader-box h1{
+    font-size:70px;
+    animation:loaderBounce 1s infinite;
+}
+
+.loader-box h2{
+    margin:15px 0;
+    color:#ffd700;
+}
+
+.loading-bar{
+    width:100%;
+    height:12px;
+    background:#420000;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+#loadingFill{
+    width:0%;
+    height:100%;
+    background:linear-gradient(90deg,#ffd700,#ff8c00);
+    border-radius:50px;
+}
+
+#loadingText{
+    margin-top:15px;
+    color:#fff;
+}
+
+/* =========================
+   MUSIC BUTTON
+========================= */
+
+#musicBtn{
+    position:fixed;
+    top:20px;
+    right:20px;
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    background:linear-gradient(135deg,#ffd700,#d4af37);
+    color:#7a0000;
+    font-size:22px;
+    cursor:pointer;
+    z-index:1000;
+    transition:.4s;
+    box-shadow:0 0 20px rgba(255,215,0,.5);
+}
+
+#musicBtn:hover{
+    transform:rotate(360deg) scale(1.1);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    position:relative;
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    overflow:hidden;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("images/bg.jpg") center/cover no-repeat;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:
+    radial-gradient(circle,
+    transparent,
+    rgba(0,0,0,.6));
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:800px;
+    padding:20px;
+}
+
+.hero-content h3{
+    font-size:25px;
+    color:#ffd700;
+    letter-spacing:3px;
+}
+
+.hero-content h1{
+    font-size:90px;
+    color:#fff;
+    text-shadow:
+    0 0 10px #ffd700,
+    0 0 30px crimson;
+    margin:20px 0;
+}
+
+.hero-content h2{
+    font-size:45px;
+    color:#ffd700;
+}
+
+.hero-content p{
+    margin:25px auto;
+    max-width:650px;
+    line-height:1.8;
+    color:#eee;
+}
+
+#startBtn{
+    padding:18px 45px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#ffd700,#ff9d00);
+    color:#660000;
+    font-size:18px;
+    cursor:pointer;
+    transition:.4s;
+    font-weight:bold;
+}
+
+#startBtn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 30px gold;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+section{
+    padding:100px 8%;
+}
+
+section h2{
+    text-align:center;
+    font-size:45px;
+    color:#ffd700;
+    margin-bottom:50px;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes loaderBounce{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+}
+
+@keyframes glow{
+
+    from{
+        text-shadow:0 0 10px gold;
+    }
+
+    to{
+        text-shadow:0 0 35px crimson;
+    }
+
+}
+/* =========================
+   AGE COUNTER
+========================= */
+
+.age-section{
+    background:linear-gradient(180deg,#300000,#180000);
+}
+
+.counter{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:25px;
+}
+
+.counter .box{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,215,0,.35);
+    border-radius:20px;
+    text-align:center;
+    padding:35px 20px;
+    transition:.4s;
+}
+
+.counter .box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,215,0,.4);
+}
+
+.counter h1{
+    font-size:55px;
+    color:#ffd700;
+}
+
+.counter span{
+    color:#fff;
+    letter-spacing:1px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+    background:#220000;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+    border:3px solid rgba(255,215,0,.4);
+    transition:.5s;
+    cursor:pointer;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 30px gold;
+}
+
+/* =========================
+   TIMELINE
+========================= */
+
+.timeline{
+    background:linear-gradient(#2d0000,#170000);
+}
+
+.timeline-box{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.timeline .item{
+    background:rgba(255,255,255,.08);
+    border-left:6px solid gold;
+    padding:25px;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.timeline .item:hover{
+    transform:translateX(10px);
+    background:rgba(255,255,255,.12);
+}
+
+.timeline .item h3{
+    color:#ffd700;
+    margin-bottom:10px;
+}
+
+.timeline .item p{
+    color:#ddd;
+    line-height:1.7;
+}
+
+/* =========================
+   FINAL WISH
+========================= */
+
+.wish{
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("images/bg2.jpg") center/cover no-repeat;
+}
+
+.wish h1{
+    font-size:70px;
+    color:#ffd700;
+    animation:glow 2s infinite alternate;
+}
+
+.wish h2{
+    font-size:55px;
+    margin:20px 0;
+    color:#fff;
+}
+
+.wish p{
+    max-width:700px;
+    margin:auto;
+    line-height:2;
+    color:#eee;
+    font-size:18px;
+}
+/* =========================
+   LETTER SECTION
+========================= */
+
+.letter{
+    background:linear-gradient(180deg,#180000,#300000);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.letter-box{
+    width:100%;
+    max-width:900px;
+    background:rgba(255,255,255,.08);
+    border:2px solid rgba(255,215,0,.4);
+    backdrop-filter:blur(20px);
+    border-radius:20px;
+    padding:50px;
+    box-shadow:0 0 35px rgba(255,215,0,.25);
+}
+
+.letter-box h2{
+    color:#FFD700;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+#typingText{
+    font-size:18px;
+    line-height:2;
+    color:#f5f5f5;
+    text-align:justify;
+}
+
+/* =========================
+   HEARTS
+========================= */
+
+#hearts{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:1;
+}
+
+.heart{
+    position:absolute;
+    color:#ff4d6d;
+    font-size:24px;
+    animation:heartFloat linear forwards;
+    opacity:.8;
+}
+
+@keyframes heartFloat{
+
+    0%{
+        transform:translateY(100vh) scale(.6);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) scale(1.4);
+        opacity:0;
+    }
+
+}
+
+/* =========================
+   FIREWORK CANVAS
+========================= */
+
+#fireworks{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:0;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#100000;
+    text-align:center;
+    padding:30px;
+    border-top:1px solid rgba(255,215,0,.3);
+}
+
+footer h3{
+    color:#FFD700;
+    font-weight:500;
+}
+
+/* =========================
+   FADE ANIMATION
+========================= */
+
+.fadeUp{
+    opacity:0;
+    transform:translateY(70px);
+    transition:1s;
+}
+
+.fadeUp.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+.hero-content h1{
+    font-size:65px;
+}
+
+.hero-content h2{
+    font-size:35px;
+}
+
+section h2{
+    font-size:36px;
+}
+
+.wish h1{
+    font-size:50px;
+}
+
+.wish h2{
+    font-size:38px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:48px;
+}
+
+.hero-content h2{
+    font-size:28px;
+}
+
+.hero-content h3{
+    font-size:20px;
+}
+
+.hero-content p{
+    font-size:15px;
+}
+
+#startBtn{
+    width:100%;
+}
+
+.counter{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.gallery-grid{
+    grid-template-columns:1fr;
+}
+
+.letter-box{
+    padding:30px 20px;
+}
+
+#typingText{
+    font-size:16px;
+}
+
+.wish h1{
+    font-size:42px;
+}
+
+.wish h2{
+    font-size:30px;
+}
+
+}
+
+@media(max-width:480px){
+
+.counter{
+    grid-template-columns:1fr;
+}
+
+.loader-box{
+    width:90%;
+    padding:30px;
+}
+
+.loader-box h1{
+    font-size:55px;
+}
+
+.hero-content h1{
+    font-size:40px;
+}
+
+section{
+    padding:70px 20px;
+}
+
+#musicBtn{
+    width:50px;
+    height:50px;
+}
+
+}
+.gallery img.active{
+    transform:scale(1.15);
+    z-index:100;
+    position:relative;
+    box-shadow:0 0 40px gold;
+}

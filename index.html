@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Rony ❤️</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= LOADER ================= -->
+
+    <div id="loader">
+
+        <div class="loader-box">
+
+            <h1>🎂</h1>
+
+            <h2>Loading Surprise...</h2>
+
+            <div class="loading-bar">
+
+                <div id="loadingFill"></div>
+
+            </div>
+
+            <h3 id="loadingText">0%</h3>
+
+        </div>
+
+    </div>
+
+    <!-- ================= MUSIC ================= -->
+
+    <audio id="birthdayMusic" loop>
+
+        <source src="music/birthday.mp3" type="audio/mpeg">
+
+    </audio>
+
+    <button id="musicBtn">
+
+        <i class="fa-solid fa-music"></i>
+
+    </button>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h3>A Special Surprise For</h3>
+
+            <h1>RONY</h1>
+
+            <h2>❤️ Happy Birthday ❤️</h2>
+
+            <p>
+
+                Wishing you endless happiness,
+
+                success and beautiful memories.
+
+            </p>
+
+            <button id="startBtn">
+
+                Open Surprise
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= AGE ================= -->
+
+    <section class="age-section">
+
+        <h2>Live Age Counter</h2>
+
+        <div class="counter">
+
+            <div class="box">
+
+                <h1 id="years">00</h1>
+
+                <span>Years</span>
+
+            </div>
+
+            <div class="box">
+
+                <h1 id="months">00</h1>
+
+                <span>Months</span>
+
+            </div>
+
+            <div class="box">
+
+                <h1 id="days">00</h1>
+
+                <span>Days</span>
+
+            </div>
+
+            <div class="box">
+
+                <h1 id="hours">00</h1>
+
+                <span>Hours</span>
+
+            </div>
+
+            <div class="box">
+
+                <h1 id="minutes">00</h1>
+
+                <span>Minutes</span>
+
+            </div>
+
+            <div class="box">
+
+                <h1 id="seconds">00</h1>
+
+                <span>Seconds</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+
+    <section class="gallery">
+
+        <h2>Beautiful Memories 📸</h2>
+
+        <div class="gallery-grid">
+
+            <img src="images/1.jpg">
+
+            <img src="images/2.jpg">
+
+            <img src="images/3.jpg">
+
+            <img src="images/4.jpg">
+
+            <img src="images/5.jpg">
+
+            <img src="images/6.jpg">
+
+            <img src="images/7.jpg">
+
+            <img src="images/8.jpg">
+
+        </div>
+
+    </section>
+
+    <!-- ================= LETTER ================= -->
+
+    <section class="letter">
+
+        <div class="letter-box">
+
+            <h2>💌 A Letter For You</h2>
+
+            <p id="typingText"></p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TIMELINE ================= -->
+
+    <section class="timeline">
+
+        <h2>Journey Of Memories</h2>
+
+        <div class="timeline-box">
+
+            <div class="item">
+
+                <h3>🎈 Childhood</h3>
+
+                <p>Every smile became a memory.</p>
+
+            </div>
+
+            <div class="item">
+
+                <h3>🏫 School Life</h3>
+
+                <p>Friends, fun and unforgettable days.</p>
+
+            </div>
+
+            <div class="item">
+
+                <h3>🎓 College</h3>
+
+                <p>Dreams started becoming reality.</p>
+
+            </div>
+
+            <div class="item">
+
+                <h3>❤️ Future</h3>
+
+                <p>May every dream come true.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= WISH ================= -->
+
+    <section class="wish">
+
+        <h1>Happy Birthday</h1>
+
+        <h2>RONY ❤️</h2>
+
+        <p>
+
+            May your life always shine like gold,
+
+            and your smile remain forever.
+
+        </p>
+
+    </section>
+
+    <!-- ================= FIREWORK ================= -->
+
+    <canvas id="fireworks"></canvas>
+
+    <!-- ================= FLOATING HEART ================= -->
+
+    <div id="hearts"></div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h3>
+
+            Made with ❤️ especially for Rony
+
+        </h3>
+
+    </footer>
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
